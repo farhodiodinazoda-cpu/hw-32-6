@@ -19,7 +19,7 @@ header {
 }
 
 header h2 {
-    color: #ffdc24;
+  color: #ffdc24;
 }
 
 header h3 {
@@ -41,4 +41,54 @@ header h3 {
 .phone {
   color: #ffdc24;
   font-size: 12px;
+}
+
+.hero {
+  height: 260px;
+  padding: 75px 14px;
+  background-color: #dce6e9;
+  background-image: url("./image.png");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.s1 {
+  padding: 34px 14px 30px;
+  display: flex;
+  justify-content: space-around;
+  gap: 25px;
+}
+
+.f {
+  background-color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.f h3 {
+  font-size: 23px;
+  color: #159d58;
+  margin-bottom: 6px;
+}
+
+.f h4 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.f p {
+  font-size: 13px;
+  color: #777;
 }
