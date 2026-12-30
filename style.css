@@ -92,3 +92,59 @@ header h3 {
   font-size: 13px;
   color: #777;
 }
+
+.photo {
+  padding: 0 14px 40px;
+}
+
+.photo h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.photo-list {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+}
+
+.photo-card {
+  border-radius: 10px;
+  background-color: white;
+  padding-bottom: 15px;
+}
+
+.photo-card img {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  height: 200px;
+}
+
+.p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  color: #105332;
+}
+
+.photo-card h3,
+.photo-card p {
+  margin: 10px;
+}
+
+button {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 7px 14px;
+  background-color: #159d50;
+  color: white;
+  font-size: 12px;
+}
+
+.sp {
+  color: #159d58;
+}
