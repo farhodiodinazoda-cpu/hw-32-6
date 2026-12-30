@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  background-color: #f1f5f4;
+  color: #26352f;
+}
+
+header {
+  min-height: 40px;
+  padding: 0 14px;
+  background-color: #105332;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h2 {
+    color: #ffdc24;
+}
+
+header h3 {
+  font-size: 18px;
+  color: white;
+}
+
+.na {
+  display: flex;
+  gap: 22px;
+  font-size: 12px;
+}
+
+.na span {
+  color: white;
+  cursor: pointer;
+}
+
+.phone {
+  color: #ffdc24;
+  font-size: 12px;
+}
