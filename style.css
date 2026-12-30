@@ -192,3 +192,94 @@ button {
 .equipment li {
   margin-bottom: 10px;
 }
+
+.gumy {
+  padding: 20px 14px 40px;
+}
+
+.gumy h2,
+.prices h2,
+.faq h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.lists {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.gum {
+  flex: 1;
+  background-color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.gum img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+.gum h3 {
+  margin: 10px;
+}
+
+.gum p {
+  font-size: 12px;
+  color: #777;
+}
+
+.prices {
+  padding: 20px 14px 40px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  font-size: 13px;
+}
+
+th {
+  background-color: #105332;
+  color: white;
+  text-align: left;
+}
+
+.h2 {
+  text-align: center;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.fu {
+  padding: 20px 14px 40px;
+}
+
+.div {
+  display: flex;
+  justify-content: center;
+}
+
+.fa {
+  width: 100%;
+  margin: 10px;
+  border-radius: 10px;
+  display: flex;
+  gap: 15px;
+  background-color: white;
+  padding: 20px;
+}
+
+.fa p {
+  color: #777;
+  font-size: 13px;
+  margin-top: 8px;
+}
